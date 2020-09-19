@@ -17,6 +17,7 @@
 - `target=` Identifikátor podporované databáze pro přesměrování (povinný při použití `format=redirect`)
 
 Chybí?
+- řešení chyb s neunikátním identifikátorem na WD: vracet všechny, nebo pro jednoduchost prostě první, beztak to je chyba na straně WD?
 - řešení více identifikátorů v jedné položce: jestli vracet jen preferované? nebo i možnost požádat jen o jeden?? (ostatně jak při přesměrování?)
 
 ### Podporované databáze
