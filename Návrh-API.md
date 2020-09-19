@@ -20,10 +20,11 @@ Chybí?
 - řešení více identifikátorů v jedné položce: jestli vracet jen preferované? nebo i možnost požádat jen o jeden?? (ostatně jak při přesměrování?)
 
 ### Podporované databáze
-- `wikidata` – [Wikidata](https://www.wikidata.org/) [např.](https://www.wikidata.org/wiki/Q42)
-- `isni` – [ISNI](https://isni.oclc.org/) [např.](https://isni.oclc.org/xslt/DB=1.2//CMD?ACT=SRCH&IKT=8006&TRM=ISN%3A0000+0000+8045+6315)
-- `orcid` – [ORCID](https://orcid.org/) [např.](https://orcid.org/0000-0003-0695-9266)
-- `nkcr` – [NK ČR](https://www.nkp.cz/) [např.](http://aut.nkp.cz/jn19990000029)
+- `wikidata` – [Wikidata](https://www.wikidata.org/) ([např.](https://www.wikidata.org/wiki/Q42))
+- `wikipedia` – [Wikipedie](https://cs.wikipedia.org/) ([např.](https://cs.wikipedia.org/wiki/Douglas_Adams))
+- `isni` – [ISNI](https://isni.oclc.org/) ([např.](https://isni.oclc.org/xslt/DB=1.2//CMD?ACT=SRCH&IKT=8006&TRM=ISN%3A0000+0000+8045+6315))
+- `orcid` – [ORCID](https://orcid.org/) ([např.](https://orcid.org/0000-0003-0695-9266))
+- `nkcr` – [NK ČR](https://www.nkp.cz/) ([např.](http://aut.nkp.cz/jn19990000029))
 
 ### Výstup
 
