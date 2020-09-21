@@ -1,7 +1,7 @@
 ## Usecasy
 - jednoduchá lidsky čitelná stránka se seznamem identifikátorů s odkazy
 - API pro zjištění identifikátorů/odkazů, vracející strojově čitelná data k dalšímu zpracování
-- přesměrování na jeden z dalších podporovaných autoritních záznamů
+- přesměrování na jeden z dalších podporovaných databází
 
 ## API
 `https://nklink.toolforge.org/link.php?parametry`
@@ -42,4 +42,9 @@ Chybí?
   }
 }
 ```
-kde dbX je vždy jeden z identifikátorů databáze výše (např. `wikidata`), `idX` a `urlX` jsou odpovídající hodnoty; typicky bude pro každou databázi v poli jen jedna hodnota, výjimečně jich může být více (viz též výše).
+kde dbX je vždy jeden z identifikátorů databáze výše (např. `wikidata`), `idX` a `urlX` jsou odpovídající hodnoty příslušného identifikátoru a URL odkazujícího na záznam v příslušné databázi; typicky bude pro každou databázi v poli jen jedna hodnota, výjimečně jich může být více (viz též výše).
+
+##### Chyby
+V případě chyby se vrátí výsledek v následující formě:
+* `null` – Došlo k neočekávané (doufejme dočasné) chybě na straně nklinku, Wikidat atp.
+* `{}` – Všechno funguje správně, ale požadovaný identifikátor není ve Wikidatech evidován, nemáme proto co vrátit.
