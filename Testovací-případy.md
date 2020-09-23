@@ -6,3 +6,4 @@
 | Michal Kršek | [xx0046428](https://nklink.toolforge.org/link.php?autid=xx0046428) | [Q71068895](https://www.wikidata.org/wiki/Q71068895) | Duplicitní ORCID |
 | Albert-László Barabási | [xx0035515](https://nklink.toolforge.org/link.php?autid=xx0035515) | [Q725467](https://www.wikidata.org/wiki/Q725467) | Kompletní sada, duplicitní ORCID, odkazy na Wikipedii |
 | Richard Bachman | [jo2008435191](https://nklink.toolforge.org/link.php?autid=jo2008435191) | [Q39829](https://www.wikidata.org/wiki/Q39829), [Q3495759](https://www.wikidata.org/wiki/Q3495759) | Momentálně duplicitní záznam na Wikidatech |
+| De doctrina christiana | [aun2006372213](https://nklink.toolforge.org/link.php?autid=aun2006372213) | [Q5244902](https://www.wikidata.org/wiki/Q5244902) | Nečlověk, bez českého štítku a popisu |
