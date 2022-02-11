@@ -25,6 +25,7 @@ Chybí?
 - `wikipedia` – [Wikipedie](https://cs.wikipedia.org/) ([např.](https://cs.wikipedia.org/wiki/Douglas_Adams))
 - `isni` – [ISNI](https://isni.oclc.org/) ([např.](https://isni.oclc.org/xslt/DB=1.2//CMD?ACT=SRCH&IKT=8006&TRM=ISN%3A0000+0000+8045+6315))
 - `orcid` – [ORCID](https://orcid.org/) ([např.](https://orcid.org/0000-0003-0695-9266))
+- `abart` – [abART](https://cs.isabart.org/) ([např.](https://cs.isabart.org/person/2280))
 
 ### Výstup
 
